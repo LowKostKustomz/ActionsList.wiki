@@ -76,7 +76,7 @@ action.list?.dismiss({
 })
 ```
 
-Also you can change actions
+Also you can edit actions
 
 ```swift
 // To change action's appearance
@@ -86,4 +86,12 @@ action.list?.reloadActions() // You should call this method to apply changes whi
 // To change action availability
 action.isEnabled = !action.isEnabled
 action.list?.reloadActions() // The same here
+```
+
+You can check if action is enabled to perform action
+
+```swift
+if action.isEnabled {
+    // Perform action
+}
 ```
