@@ -65,6 +65,10 @@ public var font: UIFont
 ```
 > Font used for button's text
 
+# Feedback generation
+
+See [Feedback Generator](https://github.com/LowKostKustomz/ActionsList/wiki/Feedback-Generator) for details
+
 # Possible actions examples
 
 You can manage list via `ActionsListDefaultButtonModel`'s `list` property
