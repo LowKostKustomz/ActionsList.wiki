@@ -17,6 +17,24 @@ and add it to list model
 list.add(action: action)
 ```
 
+## Parameters
+
+### Localized title
+
+Text to show in button. Should be localized.
+
+### Image
+
+Optional, should be 35x35 for @1x size. Displayed on left or right of the button depending on side actions list was shown in.
+
+### Action
+
+Optional, action to perform on `.touchUpInside`. Passes action model instance.
+
+### If action is enabled
+
+Default `true`, changes button's appearance and if the button can be highlighted. Action called not depending on this property (see examples below).
+
 # Appearance
 
 You can customize action's appearance via the `ActionsListDefaultButtonModel`'s `appearance` property or edit `ActionsListAppearance.Button.common` to change default button appearance.
